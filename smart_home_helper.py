@@ -24,8 +24,6 @@ except ImportError:STREAMLIT_AVAILABLE = False
 # 2.Configuration
 OPENAI_API_KEY=os.getenv("OPENAI_API_KEY")if not OPENAI_API_KEY:
     raise ValueError("Please set the OPENAI_API_KEY environment variable.")
-# Path to your FAQ CSV
-FAQ_CSV="faq_dataset.csv" 
 
 
 # 3.Load and Preprocess Dataset
